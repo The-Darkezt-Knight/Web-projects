@@ -169,7 +169,7 @@
         <div id="header">
             <button id="return-btn"> <i class="fa-solid fa-chevron-left"></i> back</button>
             <h1>Sign in</h1>
-            <p>Sign in using your account</p>
+            <p id="subheading">Sign in using your account</p>
         </div>
         <div id="form">
             <form action="submit">
@@ -184,31 +184,43 @@
     </div>
     <script>
         const user_form = document.getElementById("user-form");
-        const username = document.getElementById("username");
+        const username_input = document.getElementById("username");
+
         const pw_form = document.getElementById("pw-form");
+        const sub_heading = document.getElementById("subheading");
+
         const user_notification = document.getElementById("user-notification");
         const submit_btn = document.getElementById("submit-btn");
         const return_btn = document.getElementById("return-btn");
 
+        //Checks for the username then opens up the password form
         submit_btn.addEventListener("click", () => {
             event.preventDefault();
-            if(username.value === "")
+            if(username_input.value === "")
             {
-                username.style.setProperty("--placeholder-color", "red");
-                username.style.borderBottom = " 1px solid red";
+                username_input.style.setProperty("--placeholder-color", "red");
+                username_input.style.borderBottom = " 1px solid red";
                 user_notification.innerText = "Username is empty!";
             }else
             {
+                let username = document.getElementById("username").value;
                 pw_form.style.display = "block";
+                subheading.innerHTML = `Sign in as ${username}`;
                 user_form.style.display = "none";
             }
         });
 
+        //returns to the user form from the password form
         return_btn.addEventListener("click", ()=> {
             pw_form.style.display = "none";
             user_form.style.display = "block";
         })
 
+        //dynamically shows the username input from the password subheading
+        if(pw_form.display == "block")
+        {
+            
+        }
     </script>
 </body>
 </html>
