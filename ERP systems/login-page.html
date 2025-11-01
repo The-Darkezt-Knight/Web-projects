@@ -5,86 +5,210 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login page</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    <link rel="stylesheet" href="/Practice Folder/Pop-up-modal.css">
 
+</head>
     <style>
         body
         {
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
             background-color: #e9ecef;
+            font-family: sans-serif;
+            color: #001a2c;
             display: flex;
             justify-content: center;
             align-items: center;
             position: relative;
         }
 
-        #container
+        .container
         {
-            color: #001a2c;
-            width: 500px;
-            height: 600px;
-            background-color: rgb(255, 255, 255);
+            width: 30%;
+            height: 50%;
+            background-color: whitesmoke;
             border-radius: 7px;
-            box-shadow: 0px 2px 1px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
         }
 
-        #remarks
+        .container #header
         {
-            font-size: 1.5vh;
-            width: max-content;
-            height: max-content;    
+            width: 100%;
+            height: 26%;
+            display: block;
+            text-align: center;
+            line-height: 0.3;
+            padding: 15px 0 0 0;
+            box-sizing: border-box;
+        }
+
+        #return-btn
+        {
+            color: #48cae4;
+            background-color: transparent;
+            border: none;
             position: absolute;
-            z-index: 2;
-            right: 3px;
-            bottom: 1px;
+            top: 10px;
+            left: 10px;
+        }
+
+        #return-btn:hover
+        {
+            color: #023e8a;
+        }
+
+        .container #form
+        {
+            width: 100%;
+            height: 70%;
+        }
+
+        .container #form
+        {
+            width: 100%;
+            height: 70%;
+            flex-grow: 1;
+            padding: 0px 40px 20px 40px;
+            box-sizing: border-box;
+        }
+        .container #form form
+        {
+            display: flex;
+            flex-direction: column; 
+        }
+
+        #form form label
+        {
+            margin-bottom: 6px;
+        }
+
+        #form form input
+        {
+            background-color: inherit;
+            margin-bottom: 20px;
+            height: 1.5rem;
+            border: none;
+            border-bottom: 1px solid #001a2c;
+        }
+
+        #form form input:focus
+        {
+            outline: none;
+        }
+
+        #form #user-notification
+        {
+            width: 100%;
+            height: auto;
+            box-sizing: border-box;
+            font-size: 1.5vh;
+            color: red;
+            transform: translateY(-15px);
+        }
+
+        #form #button-div
+        {
+            width: 100%;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        #button-div button
+        {
+            width: 150px;
             color: #001a2c;
+            border: none;
+            padding: 10px 20px 10px 20px;
+            background-color: limegreen;
+            border-radius: 7px;
+            transition: transform 0.3s ease-out;
+            box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        #button-div button:hover
+        {
+            background-color: rgb(56, 229, 56);
+            transform: translateY(-3px);
+        }
+
+        #user-form
+        {
+            position: fixed;
+            z-index: 2;
+        }
+
+        #pw-form
+        {
+            position: fixed;
+            z-index: 1;
+            display: none;
         }
     </style>
-</head>
 <body>
-    <!--background-->
-    <div id="blurred-background">
-        <!--Parent log in form-->
-        <div id="container">
-            <form action="post">
-                <div id="header">
-                    <h1>Sign in</h1>
-                    <p>Use your Deviate account</p>
-                </div>
-                    <!--Main log in option-->
-                <div id="fill-in-section">
-                    <label for="username">Username</label>
-                    <input type="text" id="username">
-                    <label for="password">Password</label>
-                    <input type="text" id="password">
-                    <div id="submit-btn-section">
-                        <button type="submit" id="submit-btn">Sign in</button>
-                    </div>
-                    <!--Other log in options-->
-                    <div class="other-login-options">
-                        <div class="option" id="facebook" role="button" aria-label="Continue with Facebook">
-                            <i class="fa-brands fa-facebook-f"></i>
-                            <p>Continue with Facebook</p>
-                        </div>
-
-                        <div class="option" id="github" role="button" aria-label="Continue with GitHub">
-                            <i class="fa-brands fa-github"></i>
-                            <p>Continue with GitHub</p>
-                        </div>
-
-                        <div class="option" id="google" role="button" aria-label="Continue with Google">
-                            <i class="fa-brands fa-google"></i>
-                            <p>Continue with Google</p>
-                        </div>
-                    </div>
-
+    <div class="container" id="user-form">
+        <div id="header">
+            <h1>Sign in</h1>
+            <p>Sign in using your account</p>
+        </div>
+        <div id="form">
+            <form action="submit">
+                <label for="username"><h2>Enter Username</h2></label>
+                <input type="text" name="username" id="username" placeholder="Username" required>
+                <div class="error-notification-div" id="user-notification"></div>
+                <div id="button-div">
+                    <button id="submit-btn">Sign in</button>
                 </div>
             </form>
         </div>
     </div>
 
-    <div id="remarks">
-        <p>All rights reserved @2025</p>
+    <div class="container" id="pw-form">
+        <div id="header">
+            <button id="return-btn"> <i class="fa-solid fa-chevron-left"></i> back</button>
+            <h1>Sign in</h1>
+            <p>Sign in using your account</p>
+        </div>
+        <div id="form">
+            <form action="submit">
+                <label for="password"><h2>Enter password</h2></label>
+                <input type="text" name="password" id="password" placeholder="password" required>
+                <div class="error-notification-div" id="pw-notification"></div>
+                <div id="button-div">
+                    <button id="submit-btn">Continue</button>
+                </div>
+            </form>
+        </div>
     </div>
+    <script>
+        const user_form = document.getElementById("user-form");
+        const username = document.getElementById("username");
+        const pw_form = document.getElementById("pw-form");
+        const user_notification = document.getElementById("user-notification");
+        const submit_btn = document.getElementById("submit-btn");
+        const return_btn = document.getElementById("return-btn");
 
+        submit_btn.addEventListener("click", () => {
+            event.preventDefault();
+            if(username.value === "")
+            {
+                username.style.setProperty("--placeholder-color", "red");
+                username.style.borderBottom = " 1px solid red";
+                user_notification.innerText = "Username is empty!";
+            }else
+            {
+                pw_form.style.display = "block";
+                user_form.style.display = "none";
+            }
+        });
+
+        return_btn.addEventListener("click", ()=> {
+            pw_form.style.display = "none";
+            user_form.style.display = "block";
+        })
+
+    </script>
 </body>
 </html>
