@@ -1,0 +1,261 @@
+body{
+    font-family: sans-serif;
+    cursor: default;
+}
+
+header{
+    padding-left: 30px;
+    padding-right: 30px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+header img{
+    width: 100px;
+    height: auto;
+}
+
+header #navbar{
+    font-size: 20px;
+    list-style-type: none;
+    display: flex;
+    gap: 80px;
+}
+
+header #Profile{
+    width: 60px;
+    height: 60px;
+    background-color: #9ef01a;
+    border: none;
+    border-radius: 100%;
+}
+
+.main-content{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 500px;
+    background-color: rgba(178, 255, 158, 0.6);
+    align-items: center;    
+    justify-content: space-evenly;
+}
+
+.main-content .text-content-1{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 30px;
+}
+
+.text-content-1 H1{
+    font-size: 60px;
+}
+
+.text-content-1 p{
+    font-size: 40px;
+}
+
+.main-content .image-content-1{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.unique-selling-point{
+    width: 100%;
+    height: 240px;
+    display: flex;
+    align-items: center;
+}
+.unique-selling-point div{
+    width: 33.3%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.unique-selling-point .usp-2{
+    border-left: 2px solid gray;
+    border-right: 2px solid gray;
+}
+
+.best-selling-section{
+    width: 100%;
+    height: 300px;
+    background-color: rgba(178, 255, 158, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.best-selling-section #best-seller{
+    gap: 50px;
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    height: 70%;
+}
+
+.best-selling-section li{
+    width: 400px;
+    display: flex;
+    flex-direction: row;
+    border-radius: 10px;
+}
+
+.best-selling-section .image{
+    background-color: whitesmoke;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px 0 0 10px;
+}
+
+.best-selling-section img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.best-selling-section .text{
+ background-color: whitesmoke;
+ width: 50%;
+ height: 100%;
+ display: flex;
+ flex-direction: column-reverse;
+ text-align: left;
+ justify-content: space-evenly;
+ border-radius: 0 10px 10px 0;
+}
+
+.about-rice{
+    position: relative;
+    width: 100%;
+    height: 860px;
+    display: flex;
+    flex-direction: column;
+}
+
+.about-rice .about-rice-top{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.about-rice #rice-text-1{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+    width: 30%;
+    height: 50%;
+    padding-left: 50px;
+}
+
+.about-rice #title{
+    text-align: center;
+    font-size: 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+    width: 30%;
+    height: 50%;
+    padding-left: 50px;
+    padding-bottom: 90px;
+}
+
+.about-rice #rice-text-3{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+    width: 30%;
+    height: 50%;
+    padding-left: 50px;
+}
+
+.about-rice #rice-text-4{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+    width: 30%;
+    height: 50%;
+    padding-left: 50px;
+}
+
+.about-rice #rice-text-5{
+    opacity: 0%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    height: 50%;
+    padding-left: 50px;
+    padding-bottom: 90px;
+}
+
+.about-rice #rice-text-6{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    height: 50%;
+    padding-left: 50px;
+}
+
+.about-rice .about-rice-bottom{
+    width: 100%;
+    height: 50%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    z-index: -2;
+}
+.about-rice #bg-shape{
+    z-index: -1;
+    background-color: white;
+    position: absolute;
+    bottom: 130px;
+    left: 540px;
+    width: 600px;
+    height: 600px;
+    border-radius: 100%;
+}
+.about-rice img{
+    width: 1000px;
+    bottom: 0px;
+    left: 350px;
+    position: absolute;
+    z-index: -1;
+}
+
+.about-rice #table{
+    background-color: rgba(241, 241, 27, 0.6);
+    width: 100%;
+    height: 70%;
+    z-index: -2;
+}

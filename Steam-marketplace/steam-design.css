@@ -1,0 +1,191 @@
+body{
+    cursor: default;
+    overflow-x: hidden;
+}
+
+header{
+    width: 100%;
+    height: 104px;
+    background-color: #171D25;
+    display: grid;
+    place-content: center;
+}
+
+header div{
+    width: auto;
+    display: flex;
+    padding: 10px;
+    align-items: center;
+}
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    font-size: 17px;
+}
+body{
+    height: 725px;
+    width: 100%;
+    background: radial-gradient(circle, #1b2838, #171a21 );
+    color: #C5C3C0;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#install-steam{
+    align-self: first baseline;
+    margin-left: 250px;
+    margin-right: 10px;
+    height: 24px;
+    width: auto;
+    background-color: #6C9018;
+    color: #C5C3C0;
+    border: none
+}
+
+#login-btn{
+    align-self: first baseline;
+    margin-right: 10px;
+    border: none;
+    padding-right: 10px;
+    border-right: 2px solid #C5C3C0;
+    background-color: transparent;
+    color: #C5C3C0;
+}
+
+#language-btn{
+    align-self: first baseline;
+    border: none;
+    background-color: transparent;
+    color: #C5C3C0;
+    width: 65px;
+}
+
+.login-panel{
+    background-color: #181A21;
+    width: 750px;
+    padding: 20px 40px;
+    display: flex;
+    border-radius: 10px;
+}
+
+#login-form{
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+#login-form input{
+    width: 496px;
+    height: 45px;
+    background-color: #393C44;
+    border: none;
+    border-radius: 2px;
+}
+
+#login-form input{
+    font-family: sans-serif;
+    font-size: 17px;
+    color: white;
+    text-indent: 20px;
+}
+
+.submit-btn{
+
+    width: 100%;
+    display: grid;
+    place-content: center;
+}
+
+.help-btn{
+   width: 100%;
+   height: 80px;
+   display: flex;
+   justify-content: center;
+   align-items: flex-end; 
+}
+
+.help-btn a{
+    color: #C9C9C9;
+} 
+
+.qr-login{
+    width: 230px;
+    margin-left: 20px;
+    color: #C9C9C9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 150px;
+    background-color: #181A21;
+    width: 100%;
+
+}
+
+.new-to-steam{
+    margin-top: 75px;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.create-account{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.steam-learn-more{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.steam-additional-info{
+    width: 65%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    border: none;
+    border-top: 1px solid #BBBBBB;
+    border-bottom: 1px solid #BBBBBB;
+    padding: 20px;
+}
+
+.steam-legalities{
+    display: flex;
+}
+
+.steam-legalities button{
+    color: gray;
+    background-color: transparent;
+    border: none;
+    border-right: 2px solid white;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.steam-links button{
+    font-size: 15px;
+    margin-top: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: transparent;
+    border: none;
+    color: whitesmoke;
+    border-right: 2px solid white;
+    margin-bottom: 150px;
+}
+

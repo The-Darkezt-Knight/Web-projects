@@ -1,0 +1,29 @@
+body{
+    font-family: sans-serif;
+    font-size:20px;
+    background: radial-gradient(circle, #1b2838, #171a21);
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: white;
+    cursor: default;
+}
+
+nav{
+    height: 50px;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    justify-content: flex-end;
+    margin-right: 30px;
+}
+
+nav li:hover{
+    background-color: #1b2838;
+
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="/Practice Folder/Pop-up-modal.css">
+
+    <style>
+        body
+        {
+            background-color: #e9ecef;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        #container
+        {
+            color: #001a2c;
+            width: 500px;
+            height: 600px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 7px;
+            box-shadow: 0px 2px 1px rgba(0, 0, 0, 0.5);
+        }
+
+        #remarks
+        {
+            font-size: 1.5vh;
+            width: max-content;
+            height: max-content;    
+            position: absolute;
+            z-index: 2;
+            right: 3px;
+            bottom: 1px;
+            color: #001a2c;
+        }
+    </style>
+</head>
+<body>
+    <!--background-->
+    <div id="blurred-background">
+        <!--Parent log in form-->
+        <div id="container">
+            <form action="post">
+                <div id="header">
+                    <h1>Sign in</h1>
+                    <p>Use your Deviate account</p>
+                </div>
+                    <!--Main log in option-->
+                <div id="fill-in-section">
+                    <label for="username">Username</label>
+                    <input type="text" id="username">
+                    <label for="password">Password</label>
+                    <input type="text" id="password">
+                    <div id="submit-btn-section">
+                        <button type="submit" id="submit-btn">Sign in</button>
+                    </div>
+                    <!--Other log in options-->
+                    <div class="other-login-options">
+                        <div class="option" id="facebook" role="button" aria-label="Continue with Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <p>Continue with Facebook</p>
+                        </div>
+
+                        <div class="option" id="github" role="button" aria-label="Continue with GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <p>Continue with GitHub</p>
+                        </div>
+
+                        <div class="option" id="google" role="button" aria-label="Continue with Google">
+                            <i class="fa-brands fa-google"></i>
+                            <p>Continue with Google</p>
+                        </div>
+                    </div>
+
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="remarks">
+        <p>All rights reserved @2025</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deviate Home page</title>
+    <style>
+        body
+        {
+            background-color: #001a2c;
+            font-family: sans-serif;
+            overflow: hidden;
+            color: whitesmoke;
+            position: relative;
+        }
+
+        nav
+        {
+            justify-self: center;
+            width: 100vw;
+            padding: 10px 40px 0px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        #logo-section
+        {
+            width: max-content;
+            display: flex;
+            gap: 10px;
+        }
+
+        #image
+        {
+            background-image: url(/resources/images/drupal.png);
+            background-position: center;
+            background-size: contain;
+            background-repeat: no-repeat;
+            width: 40px;
+            height: auto;
+        }
+
+        #logo-section h2
+        {
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        #nav-bar-buttons
+        {
+            display: flex;
+            list-style-type: none;
+            gap: 3vw;
+        }
+        
+        #nav-bar-buttons li:hover
+        {
+            color: tomato;
+        }
+
+        #log-in-btn
+        {
+            border: none;
+            background-color: rgba(14, 200, 14, 0.815);
+            border-radius: 7px;
+            padding: 0px 40px 0px 40px;
+            color: whitesmoke;
+        }
+
+        #log-in-btn:hover
+        {
+            background-color: limegreen;
+        }
+
+        #major-text
+        {
+            justify-self: center;
+            font-size: 30px;
+            line-height: 0.2;
+            text-align: center;
+            padding: 20px 0px;
+        }
+
+        #tech-stack
+        {
+            justify-self: center;
+            width: max-content;
+            display: flex;
+            justify-content: space-evenly;
+            gap: 20px;
+
+        }
+
+        .stacks
+        {
+            width: 30vw;
+            height: 30vh;
+            padding: 0px 0px 0px 0px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 3vh;
+            font-size: 20px;
+            padding: 0px 0px 10px 0px;
+        }
+
+        .collections
+        {
+            width: 100%;
+            flex-grow: 1;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            gap: 10px
+        }
+
+        .item
+        {
+            background-color: #e5e5e5;
+            opacity: 30%;
+            width: 100%;
+            height: 100%;
+            border-radius: 7px;
+        }
+
+        .item:hover
+        {
+            transform: scale(105%);
+            background-color: rgba(255, 255, 255, 0.378);
+        }
+
+        #specializations
+        {
+            margin: 40px 0px 0px 0px;
+            justify-self: center;
+            overflow-x: hidden;
+            width: 60%;
+        }
+
+        #container
+        {
+            width: 1300px;
+            display: flex;
+            justify-content: flex-start;
+            animation: fields 20s linear infinite;
+        }
+
+        .fields
+        {
+            background-color: rgba(209, 205, 205, 0.251);
+            padding: 10px 10px 10px 10px;
+            border-radius: 7px;
+            margin: 0 10px;
+            flex-grow: 0;
+            flex-shrink: 0;
+            width: max-content;
+        }
+
+        .fields:hover
+        {
+            background-color: tomato;
+        }
+
+        @keyframes fields {
+            0% {transform: translateX(0);}
+            100% {transform: translateX(-50%);}
+        }   
+    </style>
+
+</head>
+<body>
+    <nav>
+        <div  id="logo-section">
+            <div id="image"></div>
+            <h2> <strong>Deviate</strong></h2>
+        </div>
+
+        <ul id="nav-bar-buttons">
+            <li>Links</li>
+            <li>Help</li>
+            <li>About us</li>
+            <li>Blog</li>
+            <li>More</li>
+        </ul>
+
+        <button id="log-in-btn">
+            <p>Log in</p>
+        </button>
+    </nav>
+
+    <main>
+        <div id="major-text">
+            <h1> Technologies We <span style="color: #70e000;">Use</span></h1>
+            <p>We don't just build. <span style="color: #fb6107;">We make sure you stay at the top</span></p>
+        </div>
+
+        <div id="tech-stack">
+            <div class="stacks">
+                <div class="header"> Frontend</div>
+                <div class="collections">
+                    <div class="item"></div>
+                    <div class="item"></div>
+                    <div class="item"></div>
+                    <div class="item"></div>
+                </div>
+            </div>
+            <div class="stacks">
+                <div class="header"> Backend</div>
+                <div class="collections">
+                    <div class="item"></div>
+                    <div class="item"></div>
+                    <div class="item"></div>
+                    <div class="item"></div>
+                </div>
+            </div>
+            <div class="stacks">
+                <div class="header"> Deployment</div>
+                <div class="collections">
+                    <div class="item"></div>
+                    <div class="item"></div>
+                    <div class="item"></div>
+                    <div class="item"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="specializations">
+            <div id="container">
+                <div class="fields">SEO</div>
+                <div class="fields">Web Development</div>
+                <div class="fields">Mobile App Development</div>
+                <div class="fields">DevOps</div>
+                <div class="fields">IoT</div>
+                <div class="fields">AI/ML</div>
+                <div class="fields">Data Analytics</div>
+                <div class="fields">Cloud Computing</div>
+
+                <div class="fields">SEO</div>
+                <div class="fields">Web Development</div>
+                <div class="fields">Mobile App Development</div>
+                <div class="fields">DevOps</div>
+                <div class="fields">IoT</div>
+                <div class="fields">AI/ML</div>
+                <div class="fields">Data Analytics</div>
+                <div class="fields">Cloud Computing</div>
+            </div>
+        </div>
+
+        <div id="modal-placeholder"></div>
+    </main> 
+</body>
+</html>

@@ -1,0 +1,167 @@
+        body
+        {
+            background-color: #001a2c;
+            font-family: sans-serif;
+            overflow: hidden;
+            color: whitesmoke;
+            position: relative;
+            padding: 0;
+            margin: 0;
+        }
+        
+        #blurred-background
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100vw;
+            height: 100vh;
+            background-color: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            z-index: 2;
+        }
+
+        #container
+        {
+            color: #001a2c;
+            width: 500px;
+            height: 600px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 7px;
+        }
+
+        #header
+        {
+            text-align: center;
+            padding: 10px 0 10px 0;
+            line-height: 0.3;
+        }
+
+        #fill-in-section
+        {
+            padding: 30px 0 0px 0px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #fill-in-section label,
+        #fill-in-section input
+        {
+            width: 80%;
+            height: 30px;
+        }
+
+        #fill-in-section input
+        {
+            height: 30px;
+            padding-left: 20px;
+            border-radius: 7px;
+            border: 1px solid grey;
+            margin-bottom: 10px;
+        }
+
+        #fill-in-section input:focus
+        {
+            outline: 2px solid gray;
+            outline-style: solid;
+        }
+
+        #submit-btn-section
+        {
+            width: 85%;
+            display: flex;
+            justify-content: flex-end;
+            border-bottom: 1px solid #001a2c;
+        }
+        #submit-btn-section button
+        {
+            width: 130px;
+            height: 40px;
+            background-color: rgba(14, 200, 14, 0.815);
+            border: none;
+            border-radius: 7px;
+            margin: 0 0 30px 0;
+        }
+
+        #submit-btn-section button:hover
+        {
+            background-color: limegreen;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+            opacity: 0.98;
+        }
+
+        .other-login-options
+        {
+            display: flex;
+            flex-direction: column;
+            width: 85%;
+            gap: 12px;
+            padding: 18px 0 0 0;
+            box-sizing: border-box;
+        }
+
+        .option
+        {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            width: 100%;
+            padding: 10px 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            box-sizing: border-box;
+            transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
+            user-select: none;
+        }
+
+        .option i {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            font-size: 16px;
+        }
+
+        .option p {
+            margin: 0;
+            font-weight: 700;
+            font-size: 0.98rem;
+            line-height: 1;
+        }
+
+        .option:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+            opacity: 0.98;
+        }
+
+        #facebook
+        {
+            background: linear-gradient(180deg,#1877f2,#165ecf);
+            color: #fff;
+            border: none;
+        }
+        #github
+        {
+            background: linear-gradient(180deg,#24292e,#0f1417);
+            color: #fff;    
+            border: none;
+        }
+        #google
+        {
+            background: #fff;
+            color: #222;
+            border: 1px solid #e5e7eb;
+        }
+
+        #facebook i, #github i { color: white; }
+
+        @media (max-width: 520px) {
+            #container { width: 92%; height: auto; padding-bottom: 18px; }
+            .option { padding: 10px; gap: 10px; }
+            .option i { width: 30px; height: 30px; font-size: 15px; }
+            .option p { font-size: 0.94rem; }
+        }

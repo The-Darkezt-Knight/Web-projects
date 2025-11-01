@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in</title>
+    <link rel="stylesheet" href="steam-design.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+</head>
+<body>
+    <header>
+        <div>
+            <img src="/resources/images/Steam.png" alt="The Steam image" style="width: 60px; height: 60px">
+            <H1 style="font-size: 27px;"> STEAM </H1>
+            <ul class="nav-options">
+                <li><strong> STORE</strong></li>
+                <li><strong> COMMUNITY</strong></li>
+                <li><strong> ABOUT</strong></li>
+                <li><strong> SUPPORT</strong></li>
+            </ul>
+            <button id = "install-steam"> Install Steam </button>
+            <button id="login-btn"> Login</button>
+            <select name="language" id="language-btn">
+                <option value="filipino">Filipino</option>
+                <option value="english-us">English-US</option>
+                <option value="english-uk">english-uk</option>
+            </select>
+        </div>
+    </header>
+
+    <div class="sign-in" style="width: 790px; padding-top: 100px; padding-bottom: 30px">
+        <strong>
+            <h1 style="font-size: 30px; color: #FFFFFF"> Sign in</h1>
+        </strong>
+    </div>
+
+    <div class="login-panel">
+        <div>
+            <form name="login-form" id="login-form">
+                    <label for="username" style="color: #1997E2; font-size: 12px; margin-bottom: 5px"> <b>  SIGN IN WITH ACCOUNT NAME </b></label>
+                    <input type="text" style="margin-bottom: 15px">
+                    <label for="username" style="font-size: 12px; margin-bottom: 5px"> PASSWORD </label>
+                    <input type="password">
+
+                    <div style="display: flex; flex-direction: row; align-items: center;">
+                        <input type="checkbox" name="remember-me" id="remember-me" style="width: 25px; margin-right: 7px">
+                        <label for="remember-me" style="color:#AFAFAF; font-size: 12px"> Remember me</label>
+                    </div>  
+
+                    <div class = "submit-btn">
+                        <input type="submit" name="login" id="login" value= "Sign in" style="width: 300px; height: 55px; background: linear-gradient(to right, #06BFFF, #2B78FF); color: white; font-size: 18px">
+                    </div> 
+            </form>
+
+            <div class = "help-btn"> 
+                <a target="_blank" href="https://www.youtube.com/watch?v=aPnqx56V8-0&list=RDaPnqx56V8-0&start_radio=1&pp=oAcB0gcJCcwJAYcqIYzv" style="font-size: 15px;"> Help, I can't sign in</a>
+            </div>
+        </div>
+        <div class = "qr-login">
+            <div style="font-size: 12px; color: #1997E2; display: flex; align-items:right; width: 100%; margin-bottom: 10pxx"> <b> OR SIGN IN WITH QR </b></div>
+            <div style="width: 230px; height: 230px; background-color: white; border-radius: 10px">
+                <img src="/resources/images/Qr-code.svg" alt="" style= " width: 100%; height: 100%">
+            </div>
+            <div>
+                <p style="font-size: 14px">Use the <u> Steam mobile app</u> to sign in via QR code</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class = "new-to-steam">
+            <div class="create-account" style="width: 240px;">
+                <h1 style="font-size: 25px"><b>New to Steam?</b></h1>
+                <button style="width: 220px; height: 40px; background: linear-gradient(to right, #06BFFF, #2B78FF); border: none"> Create an account </button>
+            </div>
+            <div class = "steam-learn-more"> 
+                <p>It's free and easy. Discover thousands of <br> 
+                games to play with millions of new friends.</p>
+                <a href="https://www.youtube.com/watch?v=uD8d1KrDQcY&list=RDaPnqx56V8-0&index=3&pp=8AUB"> <u> Learn more about Steam</u></a>
+            </div>
+        </div>
+        <div class = "steam-additional-info">
+            <div class = "steam-legalities">
+                <div class="valve-logo"> <img src="/resources/images/valve-logo.png" alt="" style="width: 100%; height: 50px; object-fit: contain"></div>
+                <p style="font-size: 12px">© 2025 Valve Corporation. All rights reserved. All trademarks are property of their respective owners in the US and other countries. <br>
+                VAT included in all prices where applicable. <button> Privacy Policy</button> <button>Legal </button> <button>Steam Subscriber Agreement</button><button> Refunds </button><button style="border: none"> Cookies</button></p>
+                <div class="steam-logo" style="margin-left: 50px;"> <img src="/resources/images/Steam.png" alt="" style="width: 100%; height: 50px;"></div>
+            </div> 
+        </div>
+        <div class = "steam-links"> 
+            <button>About Valve</button>
+            <button>Jobs</button>
+            <button>Steamworks</button>
+            <button>Steam Distribution</button>
+            <button>Support</button>
+            <button>Gift Cards</button>
+            <button>Facebook</button>
+            <button>X</button>
+            <button>butterfly</button>
+         </div>
+    </footer>
+</body>
+
+    <script>
+        $(document).ready(function() {
+            $('#login-form').on('submit', function(event) {
+                event.preventDefault(); // Prevent the default form submission
+
+                // Get the values of the input fields
+                var username = $('input[type="text"]').val();
+                var password = $('input[type="password"]').val();
+
+                // Simple validation (you can enhance this as needed)
+                if (username === '' || password === '') {
+                    toastr.error('Please fill in all fields.', 'Error', {timeOut: 3000});
+                } else {
+                    // Simulate a successful login (replace this with actual authentication logic)
+                    toastr.success('Login successful!', 'Success', {timeOut: 3000});
+                    // Optionally, redirect to another page after a delay
+                    setTimeout(function() {
+                        window.location.href = 'https://store.steampowered.com/';
+                    }, 3000);
+                }
+            });
+        });
+    </script>
+</html>

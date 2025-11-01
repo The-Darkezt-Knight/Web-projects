@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <script src="https://code.iconify.design/3/3.1.1/iconify.min.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle, #1b2838, #171a21);
+            height: 100vh;
+        }
+
+        aside {
+            width: 60px; /* collapsed width */
+            transition: width 0.3s ease;
+            background-color: #2c3e50;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        aside.open {
+            width: 350px;
+        }
+
+        button {
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            padding: 10px;
+            font-size: 24px;
+        }
+
+    </style>
+</head>
+<body>
+    <aside id="sidebar">
+        <button id="toggleSidebar">
+            <span class="iconify" data-icon="mdi:menu" data-width="24" data-height="24"></span>
+        </button>
+    </aside>
+</body>
+
+    <script>
+document.getElementById('toggleSidebar').onclick = function() {
+  document.getElementById('sidebar').classList.toggle('open');
+};
+</script>
+</html>

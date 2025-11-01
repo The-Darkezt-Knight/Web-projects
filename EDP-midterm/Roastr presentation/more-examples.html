@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toastr.js Notification Types Demo</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(to bottom, #141E30, #243B55);
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    h1 {
+      margin-top: 48px;
+      margin-bottom: 36px;
+      font-weight: 700;
+      color: #fff;
+      text-align: center;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+    .toastr-info-section {
+      background: #313F52;
+      color: #fff;
+      border-radius: 18px;
+      box-shadow: 0 4px 24px rgba(36,59,85,0.13);
+      padding: 36px 32px 32px 32px;
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      font-size: 1.18rem;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+    .toastr-step {
+      background: #232b39;
+      border-radius: 14px;
+      box-shadow: 0 2px 12px rgba(36,59,85,0.10);
+      padding: 28px 24px 20px 24px;
+      margin-bottom: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .toastr-step h2 {
+      color: #FF6F61;
+      font-size: 1.3rem;
+      margin: 0 0 10px 0;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .toastr-step strong {
+      color: #FF6F61;
+      font-weight: 700;
+    }
+    .toastr-step pre {
+      background: #223247;
+      color: #fff;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 1.08rem;
+      margin: 8px 0 0 0;
+      overflow-x: auto;
+      font-family: 'Fira Mono', 'Consolas', monospace;
+    }
+    .toastr-step p {
+      margin: 0;
+      font-size: 1.12rem;
+      color: #e0eaff;
+    }
+    .buttons {
+      display: flex;
+      gap: 28px;
+      margin: 48px 0 40px 0;
+      justify-content: center;
+    }
+    button {
+      padding: 18px 38px;
+      font-size: 1.35rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      color: white;
+      transition: background 0.2s, transform 0.2s;
+      font-weight: 600;
+      box-shadow: 0 2px 12px rgba(36,59,85,0.10);
+      letter-spacing: 1px;
+    }
+    .success { background: #28a745; }
+    .error { background: #dc3545; }
+    .warning { background: #ffc107; color: #222; }
+    .info { background: #17a2b8; }
+    button:hover {
+      filter: brightness(0.92);
+      transform: translateY(-2px) scale(1.04);
+    }
+    #toast-container {
+      position: fixed !important;
+      z-index: 9999;
+    }
+    @media (max-width: 900px) {
+      .toastr-info-section {
+        padding: 18px 2vw;
+        font-size: 1rem;
+      }
+      .toastr-step {
+        padding: 16px 8px 10px 8px;
+      }
+      .buttons {
+        flex-direction: column;
+        gap: 18px;
+      }
+      button {
+        width: 100%;
+        font-size: 1.1rem;
+        padding: 14px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Toastr.js Notification Types</h1>
+  <div class="toastr-info-section">
+    <div class="toastr-step">
+      <h2>1. Include jQuery and Toastr in your HTML</h2>
+      <p>Add these lines inside your <strong>&lt;head&gt;</strong> or before <strong>&lt;/body&gt;</strong>:</p>
+      <pre>
+&lt;script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"&gt;&lt;/script&gt;
+&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css"&gt;
+&lt;script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"&gt;&lt;/script&gt;
+      </pre>
+    </div>
+    <div class="toastr-step">
+      <h2>2. Show a notification in your JavaScript</h2>
+      <p>Use any of these methods to display a notification:</p>
+      <pre>
+toastr.success("Your operation was successful!", "Success");
+toastr.error("Something went wrong.", "Error");
+toastr.warning("Please double-check your input.", "Warning");
+toastr.info("Here's some information for you.", "Information");
+      </pre>
+    </div>
+    <div class="toastr-step">
+      <h2>3. (Optional) Configure Toastr options</h2>
+      <p>Customize the appearance and behavior:</p>
+      <pre>
+toastr.options = {
+  "closeButton": true,
+  "progressBar": true,
+  "positionClass": "toast-top-right",
+  "timeOut": "3000"
+};
+      </pre>
+    </div>
+  </div>
+
+  <div class="buttons">
+    <button class="success" id="btnSuccess">Success</button>
+    <button class="error" id="btnError">Error</button>
+    <button class="warning" id="btnWarning">Warning</button>
+    <button class="info" id="btnInfo">Info</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js"></script>
+
+  <script>
+    toastr.options = {
+    "closeButton": true,
+    "progressBar": true,
+    "positionClass": "toast-top-right",
+    "timeOut": "3000"
+    };
+
+    $("#btnSuccess").click(function(){toastr.success("Your operation was successful!", "Success")})
+    $("#btnError").click(function(){toastr.error("Your operation has failed!", "Error")})
+    $("#btnWarning").click(function(){toastr.warning("Please double-check your input.", "Warning")})
+    $("#btnInfo").click(function(){toastr.info("Here's some information for you", "Important")})
+  </script>
+  <!--Put the script here-->
+
+</body>
+</html>

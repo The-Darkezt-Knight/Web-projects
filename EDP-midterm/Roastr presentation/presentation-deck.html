@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="design.css">
+    <title>Presentation deck</title>
+</head>
+<body>
+    <nav>   
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <img src="/resources/images/toastr-removebg-preview.png" alt="Toastr Icon" style="width: 40px; height: 40px;">
+            <h1 style="color: #FF6F61; line-height: 10vh; margin: 0;">Toastr.JS</h1>
+        </div>
+
+        <div>
+            <ul style="list-style: none; display: flex; gap: 40px; margin: 0; padding: 0; align-items: center;">
+            <a href="#bg-img">Introduction</a>
+            <a href="#CDN-section">CDN</a>
+            <a href="#common-in">Popular uses</a>
+            <a href="#toastr-types">Examples</a>
+        </ul>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; align-items: center; padding-right: 30px;">
+            <a href="more-examples.html" target="blank" style="margin: 0; padding: 0; font-size: 20px;"><u>How to use</u></a>
+        </div>
+    </nav>  
+
+    <div id="bg-img">
+        <div>
+            <h1 style="color: white; font-size: 26px; text-align: end; line-height: 5vh; padding-right: 20px">A lightweight, customizable JavaScript library for toast notifications - perfect for your web applications.</h1>
+        </div>
+    </div>
+
+    <div id="features-section">
+        <div style="width: 100%; height: 10vh; display: flex; flex-direction: column; justify-content: center; align-items: center; line-height: 2px"> 
+            <h1 style="font-size: 28px;"> Simple yet powerful</h1>
+            <h1 style="font-size: 20px;">Lightweight, customizable, and non-intrusive notifications for seamless user interaction.</h1>
+        </div>
+        <div class="features-cards">
+            <div class="features">
+                <div class="feature-icon">
+                    <span style="font-size: 2rem;">💡</span>
+                </div>
+                <h2>Non-blocking</h2>
+                <p>Toastr displays alerts without interrupting user actions, allowing smooth interaction while messages appear briefly on screen.</p>
+            </div>
+            <div class="features">
+                <div class="feature-icon">
+                    <span style="font-size: 2rem;">⚙️</span>
+                </div>
+                <h2>customizable</h2>
+                <p>You can easily adjust position, duration, animation, and style to match your website's design.</p>
+            </div>
+            <div class="features">
+                <div class="feature-icon">
+                    <span style="font-size: 2rem;">🚀</span>
+                </div>
+                <h2>Lightweight and Easy to use</h2>
+                <p>With minimal setup and a tiny file size, Toastr integrates quickly into any JavaScript project.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="CDN-section">
+        <div style="width: 100%; height: 10vh; display: flex; flex-direction: column; justify-content: center; align-items: center; line-height: 2px"> 
+            <h1 style="font-size: 28px;"><span style="color: #FF6F61">CDN Links</span></h1>
+            <h1 style="font-size: 20px;">Easily include Toastr in your project via CDN.</h1>
+        </div>
+        <div style="width: 90vw; max-width: 1300px; background: rgba(255, 255, 255, 0.1); border-radius: 16px; padding: 20px; box-shadow: 0 4px 24px rgba(36,59,85,0.10);">
+            <h2 style="color: #FF6F61;">JavaScript</h2>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block; margin-bottom: 10px;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js
+            </code>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block; margin-bottom: 10px;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.js
+            </code>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block; margin-bottom: 10px;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.js.map
+            </code>
+
+            <h2 style="color: #FF6F61; margin-top: 24px;">CSS</h2>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block; margin-bottom: 10px;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.css
+            </code>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block; margin-bottom: 10px;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css
+            </code>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block; margin-bottom: 10px;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.css
+            </code>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block; margin-bottom: 10px;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css
+            </code>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block; margin-bottom: 10px;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.js.map
+            </code>
+            <code style="background: rgba(0,0,0,0.2); padding: 10px; border-radius: 8px; display: block;">
+                https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/js/toastr.min.js
+            </code>
+        </div>
+    </div>
+
+    <div id="common-in">    
+        <div class="common-in-left">
+            <h1 style="color: #FF6F61;">It's commonly used in CRUD systems</h1>
+            <h2>However, it can also be found in</h2>
+            <div class="common-in-right">
+            <div class="system-card">
+                <img src="/resources/images/aspdotnet.png" alt="ASP.NET">
+                <span>ASP.NET</span>
+            </div>
+            <div class="system-card">
+                <img src="/resources/images/drupal.png" alt="Drupal">
+                <span>Drupal</span>
+            </div>
+            <div class="system-card">
+                <img src="/resources/images/laravel.png" alt="Laravel">
+                <span>Laravel</span>
+            </div>
+        </div>
+            <ul>
+                <li>Form submissions</li>
+                <li>Authentication flows</li>
+                <li>eCommerce actions</li>
+                <li>Real-time updates</li>
+                <li>File uploads</li>
+                <li>Interactive dashboards</li>
+                <li>And many more...</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="toastr-types">
+        <div style="width: 100%; height: 10vh; display: flex; flex-direction: column; justify-content: center; align-items: center; line-height: 2px"> 
+            <h1 style="font-size: 28px;"><span style="color: #FF6F61">Toastr Notification Types</span></h1>
+            <h1 style="font-size: 20px;">Toastr offers four main types of notifications to convey different levels of importance and context.</h1>
+        </div>
+        <div class="toastr-cards">
+            <div class="toastr-card" id="toastr-success">
+                <h1><span class="toastr-icon" style="color:#51A351;">✔️</span> Success</h1>
+                <p>Indicates a successful operation or action, such as form submission or data saving.</p>
+            </div>
+            <div class="toastr-card" id="toastr-info">
+                <h1><span class="toastr-icon" style="color:#2F96BA;">ℹ️</span> Info</h1>
+                <p>Provides general information or updates that are not critical but useful for the user to know.</p>
+            </div>
+            <div class="toastr-card" id="toastr-warning">
+                <h1><span class="toastr-icon" style="color:#F89406;">⚠️</span> Warning</h1>
+                <p>Alerts the user about a potential issue or cautionary situation that may require attention.</p>
+            </div>
+            <div class="toastr-card" id="toastr-error">
+                <h1><span class="toastr-icon" style="color:#BD362F;">❌</span> Error</h1>
+                <p>Indicates a failure or error in an operation, such as form validation errors or server issues.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="pros-and-cons-sect">
+        <div class="pros-cons-title">
+            Toastr: Advantages and Limitations
+        </div>
+        <div class="pros-cons-cards">
+            <div class="pros-card">
+                <div class="pros-header">
+                    <span class="pros-icon">👍</span>
+                    <span class="pros-title">Advantages</span>
+                </div>
+                <ul>
+                    <li><span class="check">✔</span> Easy to use and integrate</li>
+                    <li><span class="check">✔</span> Non-blocking messages</li>
+                    <li><span class="check">✔</span> Enhances UI design</li>
+                    <li><span class="check">✔</span> Customizable with CSS</li>
+                </ul>
+            </div>
+            <div class="cons-card">
+                <div class="cons-header">
+                    <span class="cons-icon">⚠️</span>
+                    <span class="cons-title">Limitations</span>
+                </div>
+                <ul>
+                    <li><span class="cross">✖</span> Requires jQuery</li>
+                    <li><span class="cross">✖</span> Can be distracting if overused</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- js code starts here-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+
+    <script>
+    $("#toastr-success").click(function() {
+        toastr.success("This is a success notification!");
+    });
+    $("#toastr-info").click(function() {
+        toastr.info("This is an info notification!");
+    });
+    $("#toastr-warning").click(function() {
+        toastr.warning("This is a warning notification!");
+    });
+    $("#toastr-error").click(function() {
+        toastr.error("This is an error notification!");
+    });
+    </script>
+
+    <!--css starts here-->
+    <style>
+
+    </style>
+
+    <footer id="footer-container">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <img src="/resources/images/toastr-removebg-preview.png" alt="Toastr Logo" class="footer-logo">
+            <span class="footer-title">Toastr.js Presentation</span>
+        </div>
+        <div class="footer-links">
+            <a href="https://github.com/CodeSeven/toastr" target="_blank">GitHub</a>
+            <a href="https://codeseven.github.io/toastr/" target="_blank">Official Docs</a>
+            <a href="https://cdnjs.com/libraries/toastr.js" target="_blank">CDN</a>
+        </div>
+        <div class="footer-meta">
+            <p>Made with love for educational purposes</p>
+            <p>&copy; Pido, Jose Raphael J.</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

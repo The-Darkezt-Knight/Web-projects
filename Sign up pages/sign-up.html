@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <link rel="stylesheet" href="sign-up.css">
+
+    <style>
+        main{
+            display: flex;
+            align-items: center;
+            justify-content: center; 
+            height: 85vh;   
+        }
+        .login-form{
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            padding-top: 30px;
+            height: 600px;
+            width: 500px;
+            background-color: #171a21;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            color: white;
+            border-radius: 7px;
+        }
+
+        .login-form input{
+            background-color: inherit;
+            height: 50px;
+            width: 80%;
+            margin-bottom: 10px;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            color: white;
+            padding-left: 20px;
+            font-size: 16px;
+        }
+
+        .login-form form{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+    </style>
+</head>
+<body>
+    <header style="height: 40px; margin: 10px">
+        <h1>AniHub</h1>
+    </header>
+    <nav>
+        <ul>
+            <li class="nav-links">About</li>
+            <li class="nav-links">Services</li>
+            <li class="nav-links">Download</li>
+        </ul>
+    </nav>
+    <main>
+        <div class="login-form">
+            <h2>REGISTRATION FORM</h2>
+            <form action="" style="position: relative; gap:5px">
+                <input type="text" placeholder="name">
+                <input type="text" placeholder="email">
+                <input type="text" name="" id="" placeholder="user name">
+                <input type="text" placeholder="password">
+                <div style="display: flex; align-items: center; font-size: 14px; width: 80%; gap: 15px; margin-bottom: 30px; margin-top: 20px">
+                    <input type="checkbox" style=" width:20px;">
+                    <p>By clicking the checkbox, you agree with the company's terms and policies</p>
+                </div>
+                <input type="submit" style="width: 40%; border-bottom: none; padding:none; text-align: center; background: linear-gradient(to right, #2B83A6, #57C785, #131636) ">
+                <p style="font-size: 14px; margin-bottom: 20px">Already have an account? <span><a href="/Login pages/login-page.html">Login</a></span></p>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
